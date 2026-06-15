@@ -5,7 +5,7 @@ ASCII Music Visualizer
 
 Controls:
   a s d f g h j k  → ド レ ミ ファ ソ ラ シ ド (白鍵)
-  w e   t y u      → 黒鍵 (半音)
+  w e t y u        → 黒鍵 (半音)
   q                → 終了
 """
 
